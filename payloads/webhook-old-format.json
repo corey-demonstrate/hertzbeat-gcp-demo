@@ -1,0 +1,1 @@
+{"alarmId":76456,"content":"SSL 憑證剩餘 28 天","priority":1,"status":0,"tags":{"app":"ssl_cert","monitorId":"0","monitorName":"icu-frontend-9988"},"target":"ssl_cert.days_remaining","thresholdId":33455,"times":1,"triggerTime":"2026-12-03T11:30:00"}
